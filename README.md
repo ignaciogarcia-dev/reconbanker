@@ -7,7 +7,7 @@
 
   <p>Automated bank-to-order reconciliation for financial operations teams.</p>
 
-  <p><a href="#quick-start">Get Started</a> · <a href="#documentation">Documentation</a> · <a href="#api-reference">API Reference</a></p>
+  <p><a href="#quick-start">Get Started</a> · <a href="#documentation">Documentation</a> · <a href="#api-reference">API Reference</a> · <a href="https://www.ignaciogarcia.dev/en/projects/reconbanker">Case study</a></p>
 </div>
 
 ---
@@ -154,6 +154,10 @@ For a detailed workflow see [docs/development.md](docs/development.md).
 | [docs/api-reference.md](docs/api-reference.md)     | REST endpoints and request/response shapes |
 | [docs/development.md](docs/development.md)         | Common commands, migrations, adding scripts and contexts |
 | [docs/repository-map.md](docs/repository-map.md)   | Compact source tree reference              |
+
+## Author
+
+Built by [Ignacio García](https://www.ignaciogarcia.dev/en), a full-stack engineer in Montevideo, Uruguay. Read the [ReconBanker case study](https://www.ignaciogarcia.dev/en/projects/reconbanker) on his portfolio.
 
 ## License
 
